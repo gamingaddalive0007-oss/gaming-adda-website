@@ -1,110 +1,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="GAMING ADDA Android application download page. Download the latest APK and check for updates.">
-  <title>GAMING ADDA | Official App Download</title>
-  <link rel="icon" type="image/png" href="assets/gaming_adda_logo.png">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070B16">
+<meta name="description" content="GAMING ADDA - Discover gaming tournaments, game modes and updates on Android.">
+<title>GAMING ADDA | Official Gaming Platform</title>
+<link rel="icon" type="image/png" href="assets/gaming_adda_logo.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header">
-    <a class="brand" href="#">
-      <img src="assets/gaming_adda_logo.png" alt="Gaming Adda Logo">
-      <span>GAMING <b>ADDA</b></span>
-    </a>
-    <span class="official">OFFICIAL APP</span>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-logo">
-        <img src="assets/gaming_adda_logo.png" alt="GAMING ADDA">
-      </div>
-      <div class="hero-info">
-        <div class="eyebrow">ANDROID APPLICATION</div>
-        <h1>GAMING <span>ADDA</span></h1>
-        <p class="subtitle">Official application download</p>
-        <div class="app-meta">
-          <span>VERSION 1.2</span>
-          <i></i>
-          <span>ANDROID</span>
-          <i></i>
-          <span>17.3 MB</span>
-        </div>
-        <a class="button button-primary" id="downloadButton"
-           href="https://github.com/gamingaddalive0007-oss/gaming-adda-v2/releases/download/test-apk-44-1/Gaming_Adda.apk">
-          <span class="button-icon">↓</span>
-          DOWNLOAD APK
-        </a>
-        <button class="button button-outline" id="updateButton">
-          <span class="button-icon">↻</span>
-          CHECK FOR UPDATE
-        </button>
-        <p class="status" id="statusMessage" aria-live="polite">
-          Download the Android application.
-        </p>
-      </div>
-    </section>
+<header class="header">
+  <a class="brand" href="#home">
+    <img src="assets/gaming_adda_logo.png" alt="GAMING ADDA Logo">
+    <span>GAMING <b>ADDA</b></span>
+  </a>
+  <nav class="nav">
+    <a href="#about">ABOUT</a>
+    <a href="#features">FEATURES</a>
+    <a href="#modes">GAME MODES</a>
+    <a href="#preview">PREVIEW</a>
+  </nav>
+  <a class="nav-download" href="#download">DOWNLOAD APP</a>
+</header>
 
-    <section class="stats">
-      <div class="stat-card">
-        <span class="stat-label">REGISTERED USERS</span>
-        <strong id="userCount">—</strong>
-        <small>GAMING ADDA</small>
-      </div>
-      <div class="stat-card">
-        <span class="stat-label">TOTAL WINNING PRIZE</span>
-        <strong id="prizeAmount">—</strong>
-        <small>WINNING PRIZE</small>
-      </div>
-    </section>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow"><span class="live-dot"></span> OFFICIAL ANDROID GAMING PLATFORM</div>
+    <h1>WELCOME TO<br><span>GAMING ADDA</span></h1>
+    <p class="hero-description">
+      Discover gaming tournaments, explore game modes and stay connected
+      with gaming updates — all in one Android application.
+    </p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#download">↓ &nbsp; DOWNLOAD APP</a>
+      <a class="button button-outline" href="#about">EXPLORE PLATFORM ↗</a>
+    </div>
+    <div class="hero-tags">
+      <span>ANDROID APP</span><span>TOURNAMENTS</span><span>GAMING COMMUNITY</span>
+    </div>
+  </div>
 
-    <section class="screenshots">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">APPLICATION PREVIEW</span>
-          <h2>APP SCREENSHOTS</h2>
-        </div>
-        <span class="section-count">01 — 03</span>
-      </div>
-      <div class="screenshot-grid">
-        <div class="screenshot-slot">
-          <div class="phone-frame"><span>SCREENSHOT 01</span></div>
-        </div>
-        <div class="screenshot-slot">
-          <div class="phone-frame"><span>SCREENSHOT 02</span></div>
-        </div>
-        <div class="screenshot-slot">
-          <div class="phone-frame"><span>SCREENSHOT 03</span></div>
-        </div>
-      </div>
-    </section>
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-logo-card">
+      <div class="logo-light"></div>
+      <img src="assets/gaming_adda_logo.png" alt="GAMING ADDA App Logo">
+      <span class="logo-caption">GAMING ADDA</span>
+      <small>OFFICIAL ANDROID APP</small>
+    </div>
+    <div class="floating-card floating-top"><span>🏆</span><div><b>TOURNAMENTS</b><small>Explore game modes</small></div></div>
+    <div class="floating-card floating-bottom"><span>🎮</span><div><b>GAMING UPDATES</b><small>Stay connected</small></div></div>
+  </div>
+  <div class="hero-bottom">GAMING <span>ADDA</span> <i>•</i> ANDROID EXPERIENCE</div>
+</section>
 
-    <section class="install">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow">INSTALLATION</span>
-          <h2>HOW TO INSTALL</h2>
-        </div>
-      </div>
-      <div class="steps">
-        <div class="step"><span>01</span><p>Download the GAMING ADDA APK.</p></div>
-        <div class="step"><span>02</span><p>Open the downloaded APK file.</p></div>
-        <div class="step"><span>03</span><p>Follow Android's installation instructions.</p></div>
-        <div class="step"><span>04</span><p>Open GAMING ADDA and log in.</p></div>
-      </div>
-    </section>
-  </main>
+<section class="ticker">
+  <div>GAMING ADDA <span>✦</span> BATTLE ROYALE <span>✦</span> CLASH SQUAD <span>✦</span> LONE WOLF <span>✦</span> GAMING ADDA <span>✦</span> BATTLE ROYALE <span>✦</span></div>
+</section>
 
-  <footer>
-    <div class="footer-brand">GAMING <b>ADDA</b></div>
-    <p>Official Android Application</p>
-    <small>© <span id="year"></span> GAMING ADDA. All rights reserved.</small>
-  </footer>
+<section class="about section" id="about">
+  <div class="section-kicker">01 / ABOUT THE APP</div>
+  <div class="about-grid">
+    <div>
+      <h2>YOUR GAMING<br>WORLD, <span>ONE APP.</span></h2>
+    </div>
+    <div>
+      <p class="section-copy">GAMING ADDA brings gaming tournament discovery and player-focused features together in one Android experience.</p>
+      <p class="muted-copy">Explore supported game modes, follow announcements and access the app's player features from one place.</p>
+    </div>
+  </div>
+  <div class="about-banner">
+    <div class="banner-symbol">GA</div>
+    <div><span>MADE FOR GAMING ENTHUSIASTS</span><h3>WELCOME TO THE GAMING ADDA EXPERIENCE</h3></div>
+    <div class="banner-mark">✦</div>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section class="features section" id="features">
+  <div class="section-heading">
+    <div><div class="section-kicker">02 / PLATFORM FEATURES</div><h2>EXPLORE THE <span>EXPERIENCE</span></h2></div>
+    <p>Player-focused features<br>inside the Android app.</p>
+  </div>
+  <div class="feature-grid">
+    <article class="feature-card feature-large">
+      <div class="feature-icon">🏆</div><span class="card-number">01</span>
+      <h3>TOURNAMENTS</h3>
+      <p>Explore available gaming tournaments and their details inside the app.</p>
+      <div class="card-art trophy-art">✦</div>
+    </article>
+    <article class="feature-card">
+      <div class="feature-icon">🎮</div><span class="card-number">02</span>
+      <h3>GAME MODES</h3>
+      <p>Discover Battle Royale, Clash Squad and Lone Wolf categories.</p>
+    </article>
+    <article class="feature-card">
+      <div class="feature-icon">🪙</div><span class="card-number">03</span>
+      <h3>PLAYER WALLET</h3>
+      <p>Access your in-app coin balance and points-related features.</p>
+    </article>
+    <article class="feature-card">
+      <div class="feature-icon">🔔</div><span class="card-number">04</span>
+      <h3>ANNOUNCEMENTS</h3>
+      <p>Stay informed with app updates, alerts and tournament announcements.</p>
+    </article>
+    <article class="feature-card">
+      <div class="feature-icon">💬</div><span class="card-number">05</span>
+      <h3>PLAYER SUPPORT</h3>
+      <p>Access the in-app support ticket feature when you need assistance.</p>
+    </article>
+  </div>
+</section>
+
+<section class="modes section" id="modes">
+  <div class="section-heading">
+    <div><div class="section-kicker">03 / GAME CATEGORIES</div><h2>CHOOSE YOUR <span>GAME MODE</span></h2></div>
+    <p>Explore the supported<br>tournament categories.</p>
+  </div>
+  <div class="mode-grid">
+    <article class="mode-card battle">
+      <div class="mode-art">⚔</div><span class="mode-index">MODE 01</span>
+      <h3>BATTLE ROYALE</h3><p>Explore Battle Royale tournaments.</p><span class="mode-line"></span>
+    </article>
+    <article class="mode-card clash">
+      <div class="mode-art">✦</div><span class="mode-index">MODE 02</span>
+      <h3>CLASH SQUAD</h3><p>Explore Clash Squad tournaments.</p><span class="mode-line"></span>
+    </article>
+    <article class="mode-card lone">
+      <div class="mode-art">◎</div><span class="mode-index">MODE 03</span>
+      <h3>LONE WOLF</h3><p>Explore Lone Wolf tournaments.</p><span class="mode-line"></span>
+    </article>
+  </div>
+  <div class="mode-note">SUPPORTED PLAYER FORMATS <b>SOLO</b><b>DUO</b><b>SQUAD</b></div>
+</section>
+
+<section class="showcase section" id="preview">
+  <div class="section-heading">
+    <div><div class="section-kicker">04 / VISUAL IDENTITY</div><h2>THE GAMING <span>ADDA LOOK</span></h2></div>
+    <p>A closer look at the<br>brand and app experience.</p>
+  </div>
+  <div class="showcase-grid">
+    <div class="showcase-main">
+      <div class="showcase-glow"></div>
+      <img src="assets/gaming_adda_logo.png" alt="Official GAMING ADDA logo">
+      <span>OFFICIAL APP IDENTITY</span>
+      <h3>GAMING ADDA</h3>
+    </div>
+    <div class="showcase-side">
+      <div class="mini-panel"><span>01 / DISCOVER</span><div class="mini-icon">🏆</div><h3>TOURNAMENT<br>DISCOVERY</h3></div>
+      <div class="mini-panel"><span>02 / CONNECT</span><div class="mini-icon">🔔</div><h3>GAMING<br>UPDATES</h3></div>
+    </div>
+  </div>
+  <p class="preview-note">Illustrative brand preview. Actual app screenshots can be added here later.</p>
+</section>
+
+<section class="download-section" id="download">
+  <div class="download-orb"></div>
+  <div class="download-content">
+    <div class="section-kicker">05 / GET THE APPLICATION</div>
+    <h2>ENTER THE<br><span>GAMING ADDA</span><br>EXPERIENCE.</h2>
+    <p>Get the official GAMING ADDA Android application and explore the platform.</p>
+    <a class="button button-primary download-main" id="downloadButton" href="#download">↓ &nbsp; DOWNLOAD APK</a>
+    <button class="button button-outline update-main" id="updateButton">↻ &nbsp; CHECK FOR UPDATE</button>
+    <p class="status" id="statusMessage" aria-live="polite">Check for the latest stable Android release.</p>
+    <div class="download-meta"><span>ANDROID APPLICATION</span><span>OFFICIAL RELEASE CHECK</span></div>
+  </div>
+  <div class="download-logo"><img src="assets/gaming_adda_logo.png" alt="GAMING ADDA"></div>
+</section>
+
+<section class="install section">
+  <div class="section-kicker">06 / QUICK INSTALLATION</div>
+  <h2>GET STARTED IN <span>4 STEPS</span></h2>
+  <div class="steps">
+    <div class="step"><b>01</b><div><h3>DOWNLOAD</h3><p>Get the latest stable APK from the official download section.</p></div></div>
+    <div class="step"><b>02</b><div><h3>OPEN FILE</h3><p>Open the downloaded APK on your Android device.</p></div></div>
+    <div class="step"><b>03</b><div><h3>INSTALL APP</h3><p>Follow Android's on-screen installation instructions.</p></div></div>
+    <div class="step"><b>04</b><div><h3>GET STARTED</h3><p>Open GAMING ADDA and sign in to your account.</p></div></div>
+  </div>
+</section>
+
+<section class="faq section">
+  <div class="section-kicker">07 / HELP DESK</div>
+  <h2>QUICK <span>ANSWERS</span></h2>
+  <div class="faq-item"><h3>Is GAMING ADDA an Android application?</h3><p>Yes. This website provides access to the official Android APK release when a stable release is available.</p></div>
+  <div class="faq-item"><h3>How can I check for updates?</h3><p>Use the Check for Update button in the download section to look for the latest stable APK.</p></div>
+  <div class="faq-item"><h3>Which game categories are supported?</h3><p>Battle Royale, Clash Squad and Lone Wolf tournament categories.</p></div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a class="brand footer-brand" href="#home"><img src="assets/gaming_adda_logo.png" alt=""><span>GAMING <b>ADDA</b></span></a>
+    <p>YOUR ANDROID GAMING PLATFORM</p>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  </div>
+  <div class="footer-bottom"><span>© <span id="year"></span> GAMING ADDA. ALL RIGHTS RESERVED.</span><span>OFFICIAL ANDROID APPLICATION</span></div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

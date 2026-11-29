@@ -1,5 +1,5 @@
 const OWNER = "gamingaddalive0007-oss";
-const REPO = "gaming-adda-v2";
+const REPO = "gaming-adda-website";
 const API = `https://api.github.com/repos/${OWNER}/${REPO}/releases?per_page=10`;
 
 const downloadButton = document.getElementById("downloadButton");
