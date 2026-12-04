@@ -1,6 +1,6 @@
 const APK_URL = "./Gaming_Adda.apk";
-const RELEASE_NAME = "GAMING ADDA v1.4 Stable";
-const RELEASE_DATE = "2 December 2026";
+const RELEASE_NAME = "GAMING ADDA v1.5 Stable";
+const RELEASE_DATE = "4 December 2026";
 const APK_SIZE = "17.3 MB";
 
 const downloadButton = document.getElementById("downloadButton");
